@@ -78,4 +78,4 @@ Open `http://127.0.0.1:8000/` in your browser.
 
 - The project uses SQLite for local development.
 - Create your own account through the registration page. Do not rely on shared demo credentials.
-- Configure production settings, secret keys, allowed hosts, static files, and media storage before deploying publicly.
+- The checked-in settings are development-oriented: `DEBUG` is enabled, all hosts are allowed, and a development fallback secret key is configured. Before public deployment, set a unique `SESSION_SECRET`, set `DEBUG=False`, restrict `ALLOWED_HOSTS`, and configure production static-file and media storage.
